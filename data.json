@@ -4,12 +4,12 @@
     "change": -50.0,
     "changePct": -2.44,
     "weekChangePct": -6.1,
-    "volume": 35103,
+    "volume": 36161,
     "pe": null,
     "institutionalScore": 50,
     "institutionalBias": "中性",
     "pbr": null,
-    "_updated": "2026-12-15T06:52:47.256284",
+    "_updated": "2026-12-16T04:27:17.512917",
     "_source": "twse"
   },
   "2317": {
@@ -22,7 +22,7 @@
     "institutionalScore": 50,
     "institutionalBias": "中性",
     "pbr": null,
-    "_updated": "2026-12-15T06:52:52.995000",
+    "_updated": "2026-12-16T04:27:21.908876",
     "_source": "twse"
   },
   "2454": {
@@ -30,12 +30,12 @@
     "change": -95.0,
     "changePct": -2.75,
     "weekChangePct": -11.13,
-    "volume": 7168,
+    "volume": 7615,
     "pe": null,
     "institutionalScore": 50,
     "institutionalBias": "中性",
     "pbr": null,
-    "_updated": "2026-12-15T06:52:58.589475",
+    "_updated": "2026-12-16T04:27:26.919976",
     "_source": "twse"
   },
   "2881": {
@@ -48,7 +48,7 @@
     "institutionalScore": 50,
     "institutionalBias": "中性",
     "pbr": null,
-    "_updated": "2026-12-15T06:53:03.738564",
+    "_updated": "2026-12-16T04:27:32.053091",
     "_source": "twse"
   },
   "2382": {
@@ -61,7 +61,7 @@
     "institutionalScore": 50,
     "institutionalBias": "中性",
     "pbr": null,
-    "_updated": "2026-12-15T06:53:08.969469",
+    "_updated": "2026-12-16T04:27:37.076666",
     "_source": "twse"
   }
 }
